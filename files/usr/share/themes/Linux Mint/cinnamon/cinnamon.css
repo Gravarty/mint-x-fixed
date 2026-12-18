@@ -1122,7 +1122,9 @@ StScrollBar StButton#vhandle:hover {
 .dialog {
     font-size: 1em;
     border-radius: 8px;
-    background-color: rgba(63, 63, 63, 0.95);
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(70, 70, 70, 1);
+    background-gradient-end: rgba(50, 50, 50, 1);
     color: #babdb6;
     padding: 20px;
 }

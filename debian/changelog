@@ -1,9 +1,9 @@
-mint-x-theme (2.4.9.11) unstable; urgency=medium
+mint-x-theme (2.4.9.12) unstable; urgency=medium
 
-  * Linux Mint (Cinnamon): .dialog mit dem Hintergrund der Popup-Menüs
-    (rgba(63, 63, 63, 0.95)) statt gestrecktem Verlauf
+  * Linux Mint (Cinnamon): Dialog-Hintergrund wie Popup-Menü zurückgenommen
+    (Stand wie 2.4.9.10)
 
- -- Gravarty <gravarty@localhost>  Fri, 18 Dec 2026 17:08:14 +0100
+ -- Gravarty <gravarty@localhost>  Fri, 18 Dec 2026 17:12:00 +0100
 
 mint-x-theme (2.4.9.10) unstable; urgency=medium
 
