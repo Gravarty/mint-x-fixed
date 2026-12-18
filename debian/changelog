@@ -1,3 +1,10 @@
+mint-x-theme (2.4.9.8) unstable; urgency=medium
+
+  * Linux Mint (Cinnamon): max-width auch für .menu-application-button-selected,
+    Programmliste springt beim Überfahren langer Namen nicht mehr
+
+ -- Gravarty <gravarty@localhost>  Fri, 18 Dec 2026 16:26:10 +0100
+
 mint-x-theme (2.4.9.7) unstable; urgency=medium
 
   * Mint-X-Icons: in Mint-X fehlende Programm-Icons aus dem Obsidian-Icon-Theme ergänzt;
