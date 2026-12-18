@@ -1,0 +1,7 @@
+# Automatically added by dh_icons/13.14.1ubuntu5
+if [ "$1" = "configure" ] || [ "$1" = "abort-upgrade" ] || [ "$1" = "abort-deconfigure" ] || [ "$1" = "abort-remove" ] ; then
+	if command -v update-icon-caches >/dev/null; then
+		update-icon-caches /usr/share/icons/Mint-X /usr/share/icons/Mint-X-Aqua /usr/share/icons/Mint-X-Blue /usr/share/icons/Mint-X-Brown /usr/share/icons/Mint-X-Grey /usr/share/icons/Mint-X-Orange /usr/share/icons/Mint-X-Pink /usr/share/icons/Mint-X-Purple /usr/share/icons/Mint-X-Red /usr/share/icons/Mint-X-Sand /usr/share/icons/Mint-X-Teal /usr/share/icons/Mint-X-Yellow
+	fi
+fi
+# End automatically added section

@@ -1,3 +1,9 @@
+mint-x-theme (2.4.9.3) unstable; urgency=medium
+
+  * Cinnamon-Theme "Linux Mint" wieder entfernt
+
+ -- Gravarty <gravarty@localhost>  Fri, 18 Dec 2026 15:32:00 +0100
+
 mint-x-theme (2.4.9.2) unstable; urgency=medium
 
   * mint-x-icons 1.8.2 integriert (Icons + folder-color-switcher), keine Abhängigkeit mehr
