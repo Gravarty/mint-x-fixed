@@ -69,7 +69,8 @@ StScrollBar StButton#vhandle:hover {
  * ===================================================================*/
 .notification-button,
 .notification-icon-button,
-.modal-dialog-button {
+.modal-dialog-button,
+.dialog-button {
     color: white;
     border: 1px solid #8b8b8b;
     background-gradient-direction: vertical;
@@ -82,21 +83,24 @@ StScrollBar StButton#vhandle:hover {
 
 .notification-button:hover,
 .notification-icon-button:hover,
-.modal-dialog-button:hover {
+.modal-dialog-button:hover,
+.dialog-button:hover {
     background-gradient-start: rgba(255, 255, 255, 0.3);
     background-gradient-end: rgba(255, 255, 255, 0.1);
 }
 
 .notification-button:focus,
 .notification-icon-button:focus,
-.modal-dialog-button:focus {
+.modal-dialog-button:focus,
+.dialog-button:focus {
     border: 1px solid rgba(35, 35, 35, 1);
 }
 
 .notification-button:active,
 .notification-icon-button:active,
 .modal-dialog-button:active,
-.modal-dialog-button:pressed {
+.modal-dialog-button:pressed,
+.dialog-button:active {
     background-gradient-start: rgba(255, 255, 255, 0);
     background-gradient-end: rgba(255, 255, 255, 0.2);
 }
@@ -115,22 +119,26 @@ StScrollBar StButton#vhandle:hover {
     min-width: 100px;
 }
 
-.menu.top {
+.menu.top,
+.menu.menu-top {
     border-radius: 0 0 4px 4px;
     border-top-width: 0;
 }
 
-.menu.bottom {
+.menu.bottom,
+.menu.menu-bottom {
     border-radius: 4px 4px 0 0;
     border-bottom-width: 0;
 }
 
-.menu.left {
+.menu.left,
+.menu.menu-left {
     border-radius: 0 4px 4px 0;
     border-left-width: 0;
 }
 
-.menu.right {
+.menu.right,
+.menu.menu-right {
     border-radius: 4px 0 0 4px;
     border-right-width: 0;
 }
@@ -1098,7 +1106,8 @@ StScrollBar StButton#vhandle:hover {
 /* ===================================================================
  * Modal dialogs (modalDialog.js)
  * ===================================================================*/
-.modal-dialog {
+.modal-dialog,
+.dialog {
     font-size: 1em;
     border-radius: 8px;
     background-gradient-direction: vertical;
@@ -1113,7 +1122,8 @@ StScrollBar StButton#vhandle:hover {
     padding-top: 20px;
 }
 
-.modal-dialog-button {
+.modal-dialog-button,
+.dialog-button {
     border-radius: 4px;
     font-size: 1em;
     color: white;
@@ -1125,7 +1135,8 @@ StScrollBar StButton#vhandle:hover {
     padding: 4px 32px 5px;
 }
 
-.modal-dialog-button:hover {
+.modal-dialog-button:hover,
+.dialog-button:hover {
     background-gradient-direction: vertical;
     background-gradient-start: rgba(90, 90, 90, 1);
     background-gradient-end: rgba(70, 70, 70, 1);
@@ -1133,19 +1144,39 @@ StScrollBar StButton#vhandle:hover {
 }
 
 .modal-dialog-button:active,
-.modal-dialog-button:checked {
+.modal-dialog-button:checked,
+.dialog-button:active,
+.dialog-button:checked {
     background-gradient-direction: vertical;
     background-gradient-start: rgba(60, 60, 60, 1);
     background-gradient-end: rgba(40, 40, 40, 1);
     box-shadow: inset 0px 1px 0px 0px rgba(35, 35, 35, 1);
 }
 
-.modal-dialog-button:disabled {
+.modal-dialog-button:disabled,
+.dialog-button:disabled {
     color: rgb(60, 60, 60);
 }
 
-.modal-dialog-button:focus {
+.modal-dialog-button:focus,
+.dialog-button:focus {
     padding: 3px 31px 4px;
+}
+
+.dialog-button:destructive-action {
+    background-gradient-start: #e83c44;
+    background-gradient-end: #ce1921;
+}
+
+.dialog-button:hover:destructive-action {
+    background-gradient-start: #ee4a52;
+    background-gradient-end: #e22831;
+}
+
+.dialog-button:active:destructive-action,
+.dialog-button:checked:destructive-action {
+    background-gradient-start: #b21811;
+    background-gradient-end: #be2a32;
 }
 
 .info-osd {
@@ -1161,7 +1192,8 @@ StScrollBar StButton#vhandle:hover {
     text-align: center;
 }
 
-.osd-window {
+.osd-window,
+.media-keys-osd {
     border-radius: 24px;
     background-color: rgba(55, 55, 55, 0.9);
     border: 2px solid rgba(90, 90, 90, 1.0);
@@ -1176,7 +1208,21 @@ StScrollBar StButton#vhandle:hover {
     background-color: rgba(190, 190, 190, 0.2);
 }
 
-.osd-window .level-bar {
+.media-keys-osd {
+    margin-bottom: 1em;
+}
+
+.media-keys-osd .level {
+    min-width: 160px;
+    -barlevel-height: 0.7em;
+    -barlevel-background-color: rgba(190, 190, 190, 0.2);
+    -barlevel-active-background-color: white;
+    -barlevel-amplify-color: white;
+    border-radius: 0.3em;
+}
+
+.osd-window .level-bar,
+.media-keys-osd .level-bar {
     border-radius: 0.3em;
     background-color: white;
 }
@@ -1556,6 +1602,10 @@ StScrollBar StButton#vhandle:hover {
     caret-size: 1px;
     width: 250px;
     transition-duration: 300;
+}
+
+#menu-search-entry StLabel.hint-text {
+    color: rgba(70, 70, 70, 0.3);
 }
 
 #menu-search-entry:focus,
@@ -2125,14 +2175,18 @@ StScrollBar StButton#vhandle:hover {
 }
 
 .check-box StBin,
-.check-box:focus StBin {
+.check-box:focus StBin,
+.check-box-2 StBin,
+.check-box-2:focus StBin {
     width: 16px;
     height: 16px;
     background-image: url("checkbox-off.svg");
 }
 
 .check-box:checked StBin,
-.check-box:focus:checked StBin {
+.check-box:focus:checked StBin,
+.check-box-2:checked StBin,
+.check-box-2:focus:checked StBin {
     background-image: url("checkbox.svg");
 }
 
