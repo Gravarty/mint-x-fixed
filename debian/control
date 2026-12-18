@@ -1,14 +1,15 @@
-Source: mint-themes
+Source: mint-x-theme
 Section: gnome
 Priority: optional
-Maintainer: Clement Lefebvre <root@linuxmint.com>
-Build-Depends: debhelper (>= 9), inkscape, optipng, pysassc, python3
+Maintainer: Gravarty
+Build-Depends: debhelper (>= 9), pysassc, python3
 Standards-Version: 3.9.5
 
-Package: mint-themes
-Replaces: mint-clearloox-theme, mint-x-theme, mint-y-theme, mint-z-theme, mint-themes-gtk3, cinnamon-themes
-Conflicts: mint-clearloox-theme, mint-x-theme, mint-y-theme, mint-z-theme, mint-themes-gtk3, cinnamon-themes
-Depends: ${misc:Depends}, mint-x-icons, mint-y-icons
+Package: mint-x-theme
+Replaces: mint-themes
+Conflicts: mint-themes
+Depends: ${misc:Depends}, mint-x-icons
 Architecture: all
-Description: Mint themes
- A collection of mint themes.
+Description: Mint-X theme
+ Mint-X theme (GTK2/3/4, Cinnamon, Metacity, Xfwm4, Openbox),
+ fork of mint-themes without Mint-Y.

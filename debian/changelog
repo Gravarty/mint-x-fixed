@@ -1,3 +1,9 @@
+mint-x-theme (2.4.9) unstable; urgency=medium
+
+  * Fork von mint-themes 2.4.9: nur Mint-X, ohne Mint-Y und mint-y-icons
+
+ -- Gravarty <gravarty@localhost>  Fri, 18 Dec 2026 15:23:04 +0100
+
 mint-themes (2.4.9) adrien; urgency=medium
 
   [ Michael Webster ]
