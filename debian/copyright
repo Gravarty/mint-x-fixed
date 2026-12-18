@@ -3,6 +3,9 @@ Upstream-Name: mint-x-theme
 Upstream-Contact: Clement Lefebvre <root@linuxmint.com>
 Source: https://github.com/linuxmint/mint-themes
  https://github.com/linuxmint/mint-x-icons
+ https://github.com/madmaxms/iconpack-obsidian
+Comment: Program icons missing in Mint-X were added from the Obsidian icon theme
+ (madmaxms, GPL-3+), last upstream change 2021-06-03.
 
 Files: *
 Copyright: 2012-2014 Clement Lefebvre <root@linuxmint.com>
