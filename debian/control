@@ -11,5 +11,6 @@ Conflicts: mint-themes
 Depends: ${misc:Depends}, mint-x-icons
 Architecture: all
 Description: Mint-X theme
- Mint-X theme (GTK2/3/4, Cinnamon, Metacity, Xfwm4, Openbox),
+ Mint-X theme (GTK2/3/4, Cinnamon, Metacity, Xfwm4, Openbox)
+ and the "Linux Mint" Cinnamon theme,
  fork of mint-themes without Mint-Y.
