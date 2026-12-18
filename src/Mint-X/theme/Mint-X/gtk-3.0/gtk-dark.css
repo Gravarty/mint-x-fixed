@@ -1268,6 +1268,9 @@ toolbar {
   padding: 4px 3px 3px 4px; }
   .osd toolbar {
     background-color: transparent; }
+  .primary-toolbar toolbar {
+    background-color: transparent;
+    padding: 0; }
   toolbar.osd {
     padding: 13px;
     border: none;

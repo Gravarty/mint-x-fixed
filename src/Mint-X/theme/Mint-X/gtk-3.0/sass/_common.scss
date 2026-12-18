@@ -1344,6 +1344,9 @@ toolbar {
   // on OSD
   .osd & { background-color: transparent; }
 
+  // nested in a .primary-toolbar container (e.g. EggEditableToolbar in eom)
+  .primary-toolbar & { background-color: transparent; padding: 0; }
+
   // stand-alone OSD toolbars
   &.osd {
     padding: 13px;
