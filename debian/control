@@ -13,6 +13,6 @@ Depends: ${misc:Depends}
 Architecture: all
 Description: Mint-X theme
  Mint-X theme (GTK2/3/4, Cinnamon, Metacity, Xfwm4, Openbox),
- the "Linux Mint" Cinnamon theme and the Mint-X icon theme (mint-x-icons 1.8.2, geänderte Symbole auf Stand 1.7.2,
+ the "Linux Mint" Cinnamon theme and the Mint-X icon theme (mint-x-icons 1.8.2, changed icons reverted to 1.7.2,
  missing program icons added from the Obsidian icon theme),
  fork of mint-themes without Mint-Y.
