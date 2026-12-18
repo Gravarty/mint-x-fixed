@@ -6,11 +6,12 @@ Build-Depends: debhelper (>= 9), pysassc, python3
 Standards-Version: 3.9.5
 
 Package: mint-x-theme
-Replaces: mint-themes
-Conflicts: mint-themes
-Depends: ${misc:Depends}, mint-x-icons
+Replaces: mint-themes, mint-x-icons
+Conflicts: mint-themes, mint-x-icons
+Provides: mint-x-icons
+Depends: ${misc:Depends}
 Architecture: all
 Description: Mint-X theme
- Mint-X theme (GTK2/3/4, Cinnamon, Metacity, Xfwm4, Openbox)
- and the "Linux Mint" Cinnamon theme,
+ Mint-X theme (GTK2/3/4, Cinnamon, Metacity, Xfwm4, Openbox),
+ the "Linux Mint" Cinnamon theme and the Mint-X icon theme (mint-x-icons 1.8.2),
  fork of mint-themes without Mint-Y.
