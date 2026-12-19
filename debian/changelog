@@ -1,3 +1,11 @@
+mint-x-theme (2.4.9.15) unstable; urgency=medium
+
+  * Mint-X (Cinnamon): max-width auch für .menu-application-button-selected,
+    Programmliste springt bei langen Namen nicht mehr
+  * Mint-X (Cinnamon): Innenabstand von .calendar wiederhergestellt, Kalender mittig
+
+ -- Gravarty <gravarty@localhost>  Sat, 19 Dec 2026 13:30:11 +0100
+
 mint-x-theme (2.4.9.14) unstable; urgency=medium
 
   * Mint-X icons: add application-x-generic as alias of unknown, so unknown

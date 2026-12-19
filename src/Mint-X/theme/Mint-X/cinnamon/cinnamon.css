@@ -617,6 +617,7 @@ StScrollBar StButton#vhandle:hover {
  * Date applet (calendar@cinnamon.org/calendar.js)
  * ===================================================================*/
 .calendar {
+    padding: .4em 1.75em .8em 1.75em;
     /*margin-bottom: .5em;*/
     /*margin: 0 1.0em 0 0.5em;*/
     spacing-rows: 0;
@@ -1712,6 +1713,7 @@ On-Screen Keyboard (>= Cinnamon 6.6)
     padding-left: 7px;
     padding-right: 7px;
     padding-bottom: 7px;
+    max-width: 10px;
     color: #fff;
     border-image: url("misc-assets/hover-2.png") 6;
 }
