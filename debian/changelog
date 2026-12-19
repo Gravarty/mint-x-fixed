@@ -1,3 +1,10 @@
+mint-x-theme (2.4.9.14) unstable; urgency=medium
+
+  * Mint-X icons: add application-x-generic as alias of unknown, so unknown
+    application/* types no longer fall back to the Adwaita icon
+
+ -- Gravarty <gravarty@localhost>  Sat, 19 Dec 2026 10:43:59 +0100
+
 mint-x-theme (2.4.9.13) unstable; urgency=medium
 
   * Mint-X (GTK3): verschachtelte toolbar in .primary-toolbar transparent und ohne
