@@ -1,3 +1,10 @@
+mint-x-theme (2.4.9.16) unstable; urgency=medium
+
+  * Mint-X-Icons: Links für die Debian-Pakete nvidia-settings-tesla(-418/-450/-460/-470/-535)
+    und nvidia-settings-legacy-340xx/-390xx auf nvidia-settings
+
+ -- Gravarty <gravarty@localhost>  Fri, 25 Dec 2026 17:23:00 +0100
+
 mint-x-theme (2.4.9.15) unstable; urgency=medium
 
   * Mint-X (Cinnamon): max-width auch für .menu-application-button-selected,
